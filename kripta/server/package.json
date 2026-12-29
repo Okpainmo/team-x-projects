@@ -4,8 +4,8 @@
   "description": "An EVM based DApp",
   "main": "app.js",
   "scripts": {
-    "start": "node initiate && node app.js",
-    "dev": "node initiate && nodemon app.js"
+    "start": "node initiate && node initiate && node app.js",
+    "dev": "node initiate && node initiate && nodemon app.js"
   },
   "author": "",
   "license": "ISC",
